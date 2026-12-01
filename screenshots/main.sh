@@ -5,7 +5,7 @@
 # @spout.action screenshot "Copy path" spout/copy {path}
 # @spout.action screenshot "Show in Finder" spout/reveal {path}
 # @spout.action screenshot "Open {title}" spout/open {path}
-# @spout.action screenshot --confirm "Move to Trash" galikhanov/screenshot-trash {path} {title}
+# @spout.action screenshot --confirm "Move {title} to the Trash?" "Move to Trash" galikhanov/screenshot-trash {path} {title}
 # Screenshots found by Spotlight, newest first. The subtitle is the folder,
 # the accessory the file size and the detail the screenshot itself.
 mdfind -0 "kMDItemIsScreenCapture == 1" |
